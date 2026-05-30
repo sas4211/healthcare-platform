@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Healthcare Reimagined
+
+A premium healthcare telemedicine platform built with Next.js, featuring 3D animations and a cinematic user experience.
+
+## Overview
+
+Healthcare Reimagined provides medical care online—simple, direct, and led by licensed practitioners. No waiting rooms. No unnecessary steps. Just care that works.
+
+## Features
+
+- **Cinematic 3D Experience**: Animated gradient backgrounds and floating particles create an immersive feel
+- **Doctor-Led Care**: Licensed physicians provide personalized medical evaluations and supervision
+- **Affordable Access**: Compounded GLP-1 medications starting at accessible rates
+- **Telehealth Convenience**: Online consultations, prescription management, and home delivery
+- **Evidence-Based**: Treatments backed by scientific data using proven GLP-1 compounds
+- **Transparency & Safety**: Clear pricing, thorough screening, and ongoing monitoring
+- **Fully Responsive**: Optimized for mobile, tablet, and desktop viewing
+- **Smooth Animations**: Custom CSS animations for smooth transitions
+- **Real Human Imagery**: Authentic photos of medical professionals and patients to build trust
+
+## Pages
+
+- `/` - Homepage with hero section, 3D experience, feature overview, and trust badges
+- `/about` - Our story, medical approach, patient benefits, and care team introductions
+- `/services` - Detailed service offerings, how it works (4-step process), and differentiation
+- `/get-started` - Eligibility check, pricing, real patient testimonials with images, and enrollment
+
+## Technology Stack
+
+- **Framework**: Next.js 14 (App Router, TypeScript)
+- **Styling**: Tailwind CSS with custom animations and glass morphism
+- **3D Graphics**: Three.js with custom shader effects for animated backgrounds
+- **Animations**: Custom CSS animations for smooth transitions and hover effects
+- **Images**: Next.js Image optimization with Unsplash for real human photos
+- **Icons**: Custom emoji illustrations
+- **Deployment**: Optimized for Vercel
 
 ## Getting Started
 
-First, run the development server:
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Run development server: `npm run dev`
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Customization
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Modify colors in `src/app/globals.css` by adjusting the CSS variables
+- Update content in each page's respective file in `src/app/`
+- Adjust 3D effects in the `useEffect` hook in `src/app/page.tsx`
+- Replace Unsplash image URLs in `src/app/about/page.tsx` and `src/app/get-started/page.tsx` with your own photos
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## License
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project is for educational and demonstration purposes.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Built with Next.js and a passion for accessible healthcare.
